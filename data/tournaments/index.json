@@ -1,4 +1,1 @@
-{
-  "schemaVersion": 1,
-  "tournaments": []
-}
+{"schemaVersion":1,"tournaments":[{"id":"f567ad0c-2499-4e62-b831-d0bcc91a8ddf","revision":"0def6a3f-f560-4a97-a052-73ffa1aafee1","revisionNumber":1,"displayName":"TEST","gameType":"TCG","eventType":"CUSTOM","phase":"COMPLETED","updatedAt":"2026-12-16T20:11:35.186Z"}]}
